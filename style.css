@@ -1,3 +1,7 @@
+/* FONTE DO GOOGLE */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+
 /* CONFIGURAÇÕES GERAIS */
 
 * {
@@ -7,26 +11,26 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f4;
-    color: #222;
+    font-family: 'Nunito Sans', sans-serif;
+    background-color: #f8f5ff;
+    color: #30283f;
     line-height: 1.5;
 }
 
 a {
-    color: #276749;
+    color: #7652a8;
     text-decoration: none;
 }
 
 a:hover {
-    color: #1f5139;
+    color: #5d3d8c;
 }
 
 
 /* MENU */
 
 nav {
-    background-color: #234b38;
+    background-color: #4b3472;
     color: white;
     padding: 18px 8%;
     display: flex;
@@ -41,7 +45,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #b8e6c8;
+    color: #dfd0f5;
 }
 
 nav form {
@@ -64,17 +68,20 @@ main {
     padding: 30px;
     background-color: white;
     border-radius: 8px;
-    box-shadow: 0 2px 10px #ddd;
+    box-shadow: 0 2px 10px #e5def0;
+}
+
+h1, h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #4b3472;
 }
 
 h1 {
-    color: #234b38;
     font-size: 26px;
     margin-bottom: 22px;
 }
 
 h2 {
-    color: #234b38;
     font-size: 20px;
     margin-bottom: 18px;
 }
@@ -93,7 +100,7 @@ table {
 }
 
 th {
-    background-color: #234b38;
+    background-color: #4b3472;
     color: white;
     text-align: left;
     padding: 13px;
@@ -102,21 +109,21 @@ th {
 
 td {
     padding: 12px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #e5def0;
     font-size: 14px;
 }
 
 tr:nth-child(even) {
-    background-color: #f4f6f4;
+    background-color: #f8f5ff;
 }
 
 tr:hover {
-    background-color: #eaf2ec;
+    background-color: #eee5fa;
 }
 
 tr.baixo {
-    background-color: #fff0e8;
-    color: #9b3d20;
+    background-color: #f1e8fb;
+    color: #68458f;
 }
 
 .acoes {
@@ -151,18 +158,19 @@ label {
 input {
     width: 100%;
     padding: 11px;
-    border: 1px solid #ccc;
+    border: 1px solid #d5c8e8;
     border-radius: 5px;
+    font-family: 'Nunito Sans', sans-serif;
     font-size: 14px;
 }
 
 input:focus {
     outline: none;
-    border-color: #39845e;
+    border-color: #7652a8;
 }
 
 small {
-    color: #666;
+    color: #766b83;
     font-size: 12px;
 }
 
@@ -170,25 +178,26 @@ small {
 /* BOTÕES */
 
 button {
-    background-color: #276749;
+    background-color: #7652a8;
     color: white;
     border: none;
     border-radius: 5px;
     padding: 11px 18px;
+    font-family: 'Nunito Sans', sans-serif;
     font-size: 14px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #1f5139;
+    background-color: #5d3d8c;
 }
 
 button.perigo {
-    background-color: #b83232;
+    background-color: #a84665;
 }
 
 button.perigo:hover {
-    background-color: #922727;
+    background-color: #85334f;
 }
 
 
@@ -198,13 +207,13 @@ button.perigo:hover {
     padding: 12px;
     margin-bottom: 18px;
     border-radius: 5px;
-    background-color: #e5f3e9;
-    color: #245b38;
+    background-color: #eee5fa;
+    color: #4b3472;
 }
 
 .aviso.erro {
-    background-color: #fde9e7;
-    color: #9b2929;
+    background-color: #f8e8ef;
+    color: #85334f;
 }
 
 
@@ -213,7 +222,7 @@ button.perigo:hover {
 footer {
     text-align: center;
     padding: 20px;
-    color: #666;
+    color: #766b83;
     font-size: 12px;
 }
 
