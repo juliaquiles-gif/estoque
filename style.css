@@ -1,16 +1,5 @@
-<<<<<<< HEAD
-
-/* FONTE DO GOOGLE */
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap');
-
-/* Estilização do CSS */
-=======
-/* FONTE DO GOOGLE */
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap');
-
 
 /* CONFIGURAÇÕES GERAIS */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
 
 * {
     margin: 0;
@@ -22,7 +11,7 @@ body {
     font-family: 'Nunito Sans', sans-serif;
     background-color: #f8f5ff;
     color: #30283f;
-    line-height: 1.5;
+    line-height: 1.6;
 }
 
 a {
@@ -35,11 +24,7 @@ a:hover {
 }
 
 
-<<<<<<< HEAD
-
-=======
 /* MENU */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
 
 nav {
     background-color: #4b3472;
@@ -54,6 +39,7 @@ nav {
 nav a {
     color: white;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 nav a:hover {
@@ -72,18 +58,15 @@ nav span {
 }
 
 
-<<<<<<< HEAD
-=======
 /* CONTEÚDO */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
 
 main {
     max-width: 1100px;
     margin: 35px auto;
     padding: 30px;
     background-color: white;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px #e5def0;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #e5def0;
 }
 
 h1, h2 {
@@ -92,7 +75,7 @@ h1, h2 {
 }
 
 h1 {
-    font-size: 26px;
+    font-size: 27px;
     margin-bottom: 22px;
 }
 
@@ -106,28 +89,26 @@ p {
 }
 
 
-<<<<<<< HEAD
-
-=======
-/* TABELA DE PRODUTOS */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
+/* TABELAS */
 
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 th {
     background-color: #4b3472;
     color: white;
     text-align: left;
-    padding: 13px;
+    padding: 14px;
     font-size: 14px;
 }
 
 td {
-    padding: 12px;
+    padding: 13px;
     border-bottom: 1px solid #e5def0;
     font-size: 14px;
 }
@@ -145,6 +126,9 @@ tr.baixo {
     color: #68458f;
 }
 
+
+/* AÇÕES */
+
 .acoes {
     display: flex;
     align-items: center;
@@ -157,11 +141,8 @@ tr.baixo {
 }
 
 
-<<<<<<< HEAD
-=======
 /* FORMULÁRIOS */
 
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
 .formulario {
     max-width: 500px;
     display: flex;
@@ -179,16 +160,18 @@ label {
 
 input {
     width: 100%;
-    padding: 11px;
+    padding: 12px;
     border: 1px solid #d5c8e8;
-    border-radius: 5px;
+    border-radius: 6px;
     font-family: 'Nunito Sans', sans-serif;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 input:focus {
     outline: none;
     border-color: #7652a8;
+    box-shadow: 0 0 5px #d5c8e8;
 }
 
 small {
@@ -197,24 +180,23 @@ small {
 }
 
 
-<<<<<<< HEAD
-=======
 /* BOTÕES */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
 
 button {
     background-color: #7652a8;
     color: white;
     border: none;
-    border-radius: 5px;
+    border-radius: 6px;
     padding: 11px 18px;
     font-family: 'Nunito Sans', sans-serif;
     font-size: 14px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
 button:hover {
     background-color: #5d3d8c;
+    transform: translateY(-1px);
 }
 
 button.perigo {
@@ -229,9 +211,9 @@ button.perigo:hover {
 /* MENSAGENS */
 
 .aviso {
-    padding: 12px;
+    padding: 13px;
     margin-bottom: 18px;
-    border-radius: 5px;
+    border-radius: 7px;
     background-color: #eee5fa;
     color: #4b3472;
 }
@@ -242,26 +224,20 @@ button.perigo:hover {
 }
 
 
-<<<<<<< HEAD
-
-=======
 /* RODAPÉ */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
 
 footer {
     text-align: center;
-    padding: 20px;
+    padding: 22px;
     color: #766b83;
     font-size: 12px;
 }
 
 
-<<<<<<< HEAD
-=======
-/* TABLETS E CELULARES */
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
+/* RESPONSIVIDADE */
 
 @media (max-width: 700px) {
+
     nav {
         padding: 15px 20px;
         gap: 15px;
@@ -282,6 +258,10 @@ footer {
         font-size: 22px;
     }
 
+    h2 {
+        font-size: 18px;
+    }
+
     table {
         min-width: 600px;
     }
@@ -289,8 +269,9 @@ footer {
     .acoes {
         min-width: 150px;
     }
-<<<<<<< HEAD
+
+    button {
+        padding: 10px 14px;
+    }
 }
-=======
-}
->>>>>>> 7f53e5aee3b366e68d32e397d3cc76970eac97b3
+
